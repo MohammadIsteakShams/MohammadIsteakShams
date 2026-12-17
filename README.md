@@ -70,5 +70,5 @@
 ### 📊 GitHub Stats
 *(Replace `YOUR_NEW_USERNAME` below with your new GitHub username)*
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_NEW_USERNAME&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_NEW_USERNAME&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohammadIsteakShams&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadIsteakShams&layout=compact&theme=tokyonight)
